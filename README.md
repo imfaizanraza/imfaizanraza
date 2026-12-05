@@ -73,7 +73,7 @@
 
 ---
 
-### 🐍 Contribution 
+### 🐍 Contribution Snake
 
 <div align="center">
   <picture>
